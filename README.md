@@ -28,6 +28,13 @@ Both sources publish population-weighted aggregate rates (four size bands, six s
 - Robustness: six composite-weighting schemes, leave-one-feature-out partitions and 50 random seeds.
 - Reproducibility: label-based extraction from the source spreadsheets, a fixed seed (42), and an automated verification pass that recomputes every value quoted in the dissertation.
 
+## Limits
+
+- The sources are published totals, not records of individual firms, so the results show no firm-level links or causes.
+- The 78.5% covers micro firms using or considering AI. It does not describe all micro firms, and some of those counted have not adopted AI yet.
+- The sector survey publishes no sample sizes, so the sector rates are described but not tested.
+- With only four size bands, the correlations and the k-means groups are exploratory.
+
 ## Repository layout
 
 ```
