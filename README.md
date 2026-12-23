@@ -8,9 +8,14 @@ UK SMEs are being asked to adopt AI and strengthen their cyber defences at the s
 
 ## Key findings
 
-- Among firms using or considering AI, the share with AI-specific cyber practices sits 13 to 15 percentage points below their general cyber capability from the small size band upwards, and 78.5% of AI-engaged micro firms report no such practices.
+- Among micro firms using or considering AI, 78.5% report no AI-specific cyber practices.
+- From the small size band upwards, the share of firms using or considering AI that have AI-specific cyber practices is 13 to 15 percentage points below the average rate of three general cyber governance measures among all firms of the same size. The two rates cover different groups of firms, so this is not a gap within the same firms.
 - AI adoption by sector runs from 35.2% (Defence) to 51.2% (Life Sciences).
 - Smaller firms hold technical controls at roughly two-thirds to four-fifths of the large-firm rate, but governance, response, assurance and training capabilities at roughly a fifth to a half.
+
+![AI-specific cyber practices and general cyber capability by firm size](docs/ai_governance.png)
+
+The chart comes from `analysis/make_figures.py`. V is AI-specific cyber practices among firms using or considering AI. C is general cyber capability among all firms.
 
 ## Methods
 
@@ -34,6 +39,7 @@ analysis/
   run_analysis.py                full analysis for the three research questions
   make_figures.py                figures for the results chapter
 data/                            download instructions for the source spreadsheets
+docs/                            chart shown above
 ```
 
 ## Running it
