@@ -15,3 +15,4 @@ Thumbs.db
 
 # Source data (download from ONS/DSIT, see data/README.md)
 data/*.xlsx
+data/*.ods
